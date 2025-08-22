@@ -1,0 +1,336 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+  background: #000;
+}
+
+.flight-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  color: white;
+  overflow: hidden;
+padding-top: 50px;}
+
+.flight-left .title{
+  color:#0099CC;
+  font-weight: bold;
+  font-size:75px;
+}
+
+.flight-left .subtitle{
+  color:#ffffff;
+  font-weight: bold;
+  font-size:22px;
+}
+
+.video-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+}
+
+.video-bg video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.video-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 10, 20, 0.55);
+  z-index: -1;
+}
+
+.flight-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.flight-left,
+.flight-right {
+  flex: 1;
+  min-width: 300px;
+  max-width: 600px;
+  margin-bottom: 40px;
+}
+
+.title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+  color: #ddd;
+}
+
+.flight-form-glass {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  padding: 25px 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-row {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.flight-form-glass input,
+.flight-form-glass select {
+  flex: 1;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.85);
+  color: #000;
+  font-size: 1rem;
+  min-width: 130px;
+}
+
+.flight-form-glass button {
+  padding: 14px;
+  background: #0099cc;
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.flight-form-glass button:hover {
+  background: #00c2ff;
+}
+
+.features-title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.feature-bubbles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+.feature-bubbles span {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  border-radius: 30px;
+  padding: 10px 18px;
+  font-size: 0.95rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  transition: all 0.3s ease;
+}
+
+.feature-bubbles span:hover {
+  background: #00c2ff;
+  color: #000;
+  transform: scale(1.05);
+}
+
+
+@media (max-width: 1200px) {
+  .title {
+    font-size: 2.8rem;
+  }
+
+  .subtitle {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .flight-content {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    height: 100%;
+  }
+
+  .flight-left,
+  .flight-right {
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 30px;
+  }
+
+  .input-row {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+@media (max-width: 768px) {
+  .flight-content {
+    display: block; 
+    padding: 30px 15px;
+    height: auto;
+    z-index: 1;
+  }
+
+  .flight-left,
+  .flight-right {
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 25px;
+    z-index: 1;
+  }
+
+  .title {
+    font-size: 2.2rem;
+    text-align: center;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+    text-align: center;
+    color: #ccc;
+  }
+
+  .flight-form-glass {
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .input-row {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .flight-form-glass input,
+  .flight-form-glass select {
+    width: 100%; 
+    font-size: 0.95rem;
+  }
+
+  .flight-form-glass button {
+    width: 100%;
+    font-size: 1rem;
+  }
+
+  .features-title {
+    font-size: 1.5rem;
+    text-align: center;
+    z-index: 1;
+  }
+
+  .feature-bubbles {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    z-index: 1;
+  }
+
+  .feature-bubbles span {
+    font-size: 0.85rem;
+    padding: 6px 12px;
+  }
+}
+
+@media (max-width: 425px) {
+  .flight-content {
+    display: block;
+    padding: 20px 10px;
+    height: auto;
+    z-index: 1;
+  }
+
+  .flight-left,
+  .flight-right {
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 20px;
+    z-index: 1;
+
+  }
+
+  .title {
+    font-size: 1.9rem;
+    text-align: center;
+  }
+
+  .subtitle {
+    font-size: 0.95rem;
+    text-align: center;
+  }
+
+  .flight-form-glass {
+    padding: 15px;
+    width: 100%;
+    border-radius: 15px;
+  }
+
+  .input-row {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .flight-form-glass input,
+  .flight-form-glass select {
+    width: 100%;
+    font-size: 0.9rem;
+  }
+
+  .flight-form-glass button {
+    width: 100%;
+    font-size: 0.95rem;
+    padding: 12px;
+  }
+
+  .features-title {
+    font-size: 1.3rem;
+    text-align: center;
+    z-index: 1;
+
+  }
+
+  .feature-bubbles {
+    gap: 8px;
+    justify-content: center;
+    z-index: 1;
+
+  }
+
+  .feature-bubbles span {
+    font-size: 0.8rem;
+    padding: 5px 10px;
+  }
+}
